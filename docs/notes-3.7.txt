@@ -86,6 +86,13 @@ New Features:
   colors of the terminal’s palette. They are
   drawn again in the new colors when the
   palette or the color scheme changes.
+- Twin Window shows one window on two displays.
+  Window > Twin > Open Twin of Current Window
+  opens a second window with the same tabs and
+  the same contents. You can type in either
+  one, and each can have its own size. Turn on
+  Window > Twin > Read Only to make the twin
+  view-only.
 
 Improvements:
 - A program that runs it2 again and again, such
